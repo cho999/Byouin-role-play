@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>患者カードランダム表示</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+      background: #f7f7f7;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #4a90e2;
+      color: white;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    #card {
+      margin: 40px auto 0;
+      max-width: 700px;
+      min-height: 100px;
+      font-size: 32px;
+      font-weight: bold;
+      background: white;
+      border-radius: 16px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>かんじゃカード</h1>
+  <button onclick="showRandomCard()">カードを ひく</button>
+
+  <div id="card">ボタンを おしてください</div>
+
+  <script>
+    const cards = [
+      "おなかが いたいんです。",
+      "あたまが いたいんです。",
+      "ねつが あるんです。",
+      "のどが いたいんです。",
+      "はが いたいんです。",
+      "せきが でます。",
+      "はなが でます。",
+      "ねむれないんです。",
+      "つかれています。",
+      "めが いたいんです。",
+      "みみが いたいんです。",
+      "きもちが わるいんです。",
+      "おなかが すきません。",
+      "たべたくないんです。",
+      "たくさん たべました。",
+      "さむいです。",
+      "あついです。",
+      "からだが だるいです。",
+      "めまいが します。",
+      "トイレに よく いきます。"
+    ];
+
+    function showRandomCard() {
+      const randomIndex = Math.floor(Math.random() * cards.length);
+      document.getElementById("card").textContent = cards[randomIndex];
+    }
+  </script>
+</body>
+</html>
